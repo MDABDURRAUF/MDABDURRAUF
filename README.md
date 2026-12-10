@@ -1,3 +1,5 @@
+<img src="photo.jpg" alt="Portrait of Md Abdur Rauf" width="160" align="right">
+
 # Md Abdur Rauf
 
 I build open-source analytics tools for supply chain planning and risk, with a focus on businesses operating in the United States.
