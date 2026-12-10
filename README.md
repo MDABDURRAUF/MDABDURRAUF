@@ -22,6 +22,11 @@ SupplyLens is a family of Python tools that share one idea: a prediction is only
 | [supplylens-supplier-risk](https://github.com/MDABDURRAUF/supplylens-supplier-risk) | Which suppliers are getting riskier, and on what evidence |
 | [supplylens-replenishment](https://github.com/MDABDURRAUF/supplylens-replenishment) | What to reorder, how much and when |
 | [supplylens-compliance-monitor](https://github.com/MDABDURRAUF/supplylens-compliance-monitor) | Which records break a compliance rule and need follow-up |
+| [supplylens-freight-emissions](https://github.com/MDABDURRAUF/supplylens-freight-emissions) | How much the freight emits, how solid that figure is, and what cutting it would cost |
+| [supplylens-warehouse-slotting](https://github.com/MDABDURRAUF/supplylens-warehouse-slotting) | Which item belongs in which pick location, and which re-slot moves are worth making |
+| [supplylens-spend-analytics](https://github.com/MDABDURRAUF/supplylens-spend-analytics) | Where the money goes, who it really goes to, and where it leaks |
+| [supplylens-quality-monitor](https://github.com/MDABDURRAUF/supplylens-quality-monitor) | Which supplier's or part's defect rate has really shifted, since when, and by how much |
+| [supplylens-returns](https://github.com/MDABDURRAUF/supplylens-returns) | How much will come back, why, and what to do with each returned unit |
 
 The sample data in every project is simulated and labelled as such. Results on it show that a method works; they are not findings about real companies.
 
